@@ -1,0 +1,1 @@
+Inicializando a wiki do meu site pessoal.
